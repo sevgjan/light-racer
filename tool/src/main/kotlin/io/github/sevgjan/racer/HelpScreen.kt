@@ -53,8 +53,8 @@ class HelpScreen(sealedActivity: SealedLightActivity) : SimpleLightScreen<Unit>(
                         Paragraph("Overtake 20, close call 50, rival passed 1,000, and 100 for every second left at the finish. Every five close calls win back a boost, up to two.")
                     }
                     Section("The cars") {
-                        Paragraph("ARDESIA holds the road best. PASSERO is small and quick off the line. RAZZO is the fastest and the hardest to keep on the road.")
-                        Paragraph("You start with ARDESIA. Clear stage 2 to unlock PASSERO, and stage 3 to unlock RAZZO for the last two stages.")
+                        Paragraph("ARDESIA holds the road best. PASSERO is small, quick off the line and a little faster. RAZZO is the fastest of the three.")
+                        Paragraph("You start with ARDESIA. Clear stage 2 to unlock PASSERO, and stage 3 to unlock RAZZO for the last two stages. Before each stage, after a clear or when you continue, you can pick any car you have.")
                     }
                     Spacer(Modifier.height(2f.gridUnitsAsDp()))
                 }

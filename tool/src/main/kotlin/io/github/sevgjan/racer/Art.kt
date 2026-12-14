@@ -440,12 +440,12 @@ enum class Car(
     val width: Float,
     val steer: Float,
 ) {
-    ARDESIA("ARDESIA", Art.ARDESIA_REAR, Art.ARDESIA_SIDE, 4, intArrayOf(4, 3, 5), "Steady. Wide and planted, forgives a late turn.",
-        top = .96f, accel = 5.2f, slide = .24f, width = 1.0f, steer = 2.5f),
-    PASSERO("PASSERO", Art.PASSERO_REAR, Art.PASSERO_SIDE, 6, intArrayOf(3, 5, 4), "Small and quick. Slips through gaps, longest boost.",
-        top = .88f, accel = 4.2f, slide = .28f, width = .86f, steer = 2.8f),
-    RAZZO("RAZZO", Art.RAZZO_REAR, Art.RAZZO_SIDE, 7, intArrayOf(5, 4, 3), "The fastest, and a handful. Wide, heavy steering.",
-        top = 1f, accel = 4.6f, slide = .36f, width = 1.05f, steer = 2.2f),
+    ARDESIA("ARDESIA", Art.ARDESIA_REAR, Art.ARDESIA_SIDE, 4, intArrayOf(3, 3, 5), "Steady. Wide and planted, forgives a late turn.",
+        top = .93f, accel = 5.2f, slide = .24f, width = 1.0f, steer = 2.5f),
+    PASSERO("PASSERO", Art.PASSERO_REAR, Art.PASSERO_SIDE, 6, intArrayOf(4, 5, 4), "Small and quick. Slips through gaps, longest boost.",
+        top = .96f, accel = 4.2f, slide = .26f, width = .86f, steer = 2.8f),
+    RAZZO("RAZZO", Art.RAZZO_REAR, Art.RAZZO_SIDE, 7, intArrayOf(5, 4, 4), "The fastest. Sharp steering, sure in the bends.",
+        top = 1f, accel = 4.4f, slide = .26f, width = 1.0f, steer = 2.7f),
     ;
 
     val leanLeft: Sprite = rear.lean(cabin, -1)

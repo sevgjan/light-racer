@@ -35,11 +35,12 @@ class Leg(
 )
 
 val LEGS = listOf(
-    Leg("COAST ROAD", Scenery.COAST, 7, .42f, .58f, 2.6f, 10f, 1, .84f, .007f, intArrayOf(28, 25)),
-    Leg("DESERT", Scenery.DESERT, 8, .44f, .60f, 2.2f, 26f, 1, .88f, .009f, intArrayOf(25, 23)),
-    Leg("NIGHT CITY", Scenery.CITY, 11, .40f, .58f, 3.6f, 6f, 1, .90f, .011f, intArrayOf(23, 21)),
-    Leg("MOUNTAIN PASS", Scenery.MOUNTAIN, 9, .38f, .55f, 5.6f, 20f, 1, .90f, .012f, intArrayOf(26, 24)),
-    Leg("MIDNIGHT RUN", Scenery.MIDNIGHT, 12, .48f, .66f, 3.2f, 10f, 2, .92f, .013f, intArrayOf(22, 16)),
+    // About 10% harder than 0.1.0: a little more traffic, quicker rivals, less time from checkpoints.
+    Leg("COAST ROAD", Scenery.COAST, 8, .42f, .58f, 2.6f, 10f, 1, .86f, .008f, intArrayOf(25, 23)),
+    Leg("DESERT", Scenery.DESERT, 9, .44f, .60f, 2.2f, 26f, 1, .90f, .010f, intArrayOf(23, 21)),
+    Leg("NIGHT CITY", Scenery.CITY, 12, .40f, .58f, 3.6f, 6f, 1, .92f, .012f, intArrayOf(21, 19)),
+    Leg("MOUNTAIN PASS", Scenery.MOUNTAIN, 10, .38f, .55f, 5.6f, 20f, 1, .92f, .013f, intArrayOf(23, 22)),
+    Leg("MIDNIGHT RUN", Scenery.MIDNIGHT, 12, .48f, .66f, 3.2f, 10f, 2, .92f, .014f, intArrayOf(20, 16)),
 )
 
 enum class RaceEvent { COUNT, GO, PASS, BUMP, CLOSE, CHECKPOINT, RIVAL, PASSED, BOOST, BOOST_EARNED, CLEAR, TIME_UP, BEEP, SHIFT, OFFROAD }

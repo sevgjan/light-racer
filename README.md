@@ -4,7 +4,7 @@ An 80s arcade racing game for the Light Phone III, drawn in 1-bit pixels. Three 
 
 <img src="screenshots/title.png" width="240"> <img src="screenshots/garage.png" width="240"> <img src="screenshots/race.png" width="240">
 
-- Three invented cars, each with its own way to win: ARDESIA holds the road, PASSERO is small and quick, RAZZO is the fastest and the hardest to keep on the road. You start with ARDESIA; clearing stage 2 unlocks PASSERO and clearing stage 3 unlocks RAZZO.
+- Three invented cars, each unlock a step up: ARDESIA holds the road, PASSERO is small, quick and a little faster, RAZZO is the fastest. You start with ARDESIA; clearing stage 2 unlocks PASSERO and clearing stage 3 unlocks RAZZO, and you can switch cars before any stage, including when you continue a race.
 - Five stages, each about two minutes: Coast road, Desert, Night city, Mountain pass and Midnight run. Each starts from a standstill after a 3-2-1 countdown, with 60 seconds on the clock; two checkpoints add time.
 - Traffic doesn't end your run, it costs speed, and speed is time. Near the end of each stage one of the other cars appears, weaves to block you and fights back when you draw close; pass it and stay ahead to the finish line.
 - Hold the left or right side of the screen to steer; the gas is always on and holding both sides brakes. Settings switch to slide steering with a GAS button. On the phone the camera button brakes (half press) and boosts (full press); the volume keys set the volume (with a bar on top), and Settings can have them, or the side wheel, steer instead.

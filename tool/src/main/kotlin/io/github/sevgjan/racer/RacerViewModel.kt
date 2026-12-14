@@ -115,7 +115,7 @@ class RacerViewModel(
         val target = when (mode.value) {
             Mode.TITLE -> titleScreen.also { Scenes.title(it, t, progress.value.best) }
             Mode.GARAGE -> garageScreen.also { g ->
-                Scenes.garage(garageArt, garageCar.value, garageGo, isLocked(garageCar.value), if (garageFromClear) garageLeg else null, t)
+                Scenes.garage(garageArt, garageCar.value, garageGo, isLocked(garageCar.value), if (garageLeg > 0) garageLeg else null, t)
                 g.clear()
                 garageArt.pixels.copyInto(g.pixels, W * ((Race.H - Scenes.GARAGE_H) / 2))
             }
@@ -282,8 +282,11 @@ class RacerViewModel(
     fun continueRace() {
         val p = progress.value
         val leg = p.checkpointLeg ?: return newRace()
-        garageCar.value = Car.entries[p.car.coerceIn(0, 2)]
-        startLeg(leg, p.checkpointScore)
+        // Through the garage, so a car unlocked since can be picked for the rest of the race.
+        garageCar.value = Car.entries[p.car.coerceIn(0, 2)].takeIf { !isLocked(it) } ?: Car.ARDESIA
+        garageLeg = leg; garageScore = p.checkpointScore; garageFromClear = false
+        garageGo = 0
+        enter(Mode.GARAGE)
     }
 
     private fun startLeg(leg: Int, score: Int) {
