@@ -33,3 +33,7 @@ This repo holds only the `tool/` module. Copy it into a checkout of [light-sdk](
 ```
 
 The race is plain Kotlin stepped at a fixed 60 ticks a second. The unit tests include a bot that clears every stage with every car on the clock, and a scene sheet of every stage written to `build/art/`.
+
+---
+
+More tools for the Light Phone III: [lp3.sevgjan.dev](https://lp3.sevgjan.dev)
